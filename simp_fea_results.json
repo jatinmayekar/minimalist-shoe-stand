@@ -1,0 +1,18 @@
+{
+  "revD2": {
+    "comp": 27.435,
+    "peak_vm": 10.585,
+    "p99_vm": 10.519,
+    "area_frac": 0.2917,
+    "kt": 3.65
+  },
+  "revE": {
+    "comp": 18.059,
+    "peak_vm": 7.813,
+    "p99_vm": 7.748,
+    "area_frac": 0.3123,
+    "kt": 1.18
+  },
+  "comp_drop_pct": -34.2,
+  "vm_drop_pct": -26.2
+}

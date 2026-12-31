@@ -1,0 +1,12 @@
+"L_OVERALL" = 711.20mm  ' 28.00 in overall length
+"D_DEPTH" = 248.90mm  ' 9.80 in depth (fits Bambu A1 256 mm)
+"H_HEIGHT" = 355.60mm  ' 14.00 in height
+"T_END" = 16.80mm  ' Slimmed End Frame thickness (60 x 0.28 mm)
+"WALL_CAP" = 3.60mm  ' Closed outer cap wall
+"L_COLLET" = 21.00mm  ' Integral 4-slot threaded collet length
+"EMT_OD" = 23.42mm  ' ANSI C80.3 3/4 in Steel EMT nominal OD
+"BORE_DIA" = 23.80mm  ' Straight slip bore (+0.38 mm clearance)
+"THREAD_PITCH" = 3.00mm  ' M34x3.0 45-deg support-free trapezoidal thread
+"NUT_CLEARANCE" = 0.35mm  ' Radial thread & cone clearance
+"ROD_CUT_LEN" = 696.00mm  ' 27.40 in cut length (4x fits one 10 ft stick)
+"Z_SPLIT" = 180.00mm  ' Sliding dovetail vertical split height

@@ -1,0 +1,486 @@
+{
+  "title": "Minimalist Shoe Stand \u00b7 Rev F (Corner Knee-Truss T2)",
+  "footer": "Bambu Lab A1 \u00b7 Open T2 Corner Knee-Truss (-47.5% compliance, -52.1% stress) \u00b7 6-DOF Dovetail \u00b7 717 g PLA \u00b7 13.2 hrs \u00b7 $29.10",
+  "catalog": [
+    {
+      "id": "assembled_stand",
+      "label": "Full Stand Assembly (16 pcs)",
+      "tag": "ASM",
+      "explodable": true,
+      "defaultIso": [
+        0.95,
+        -1.35,
+        0.72
+      ],
+      "summary": "28.00\" \u00d7 9.80\" \u00d7 14.00\" \u00b7 Open Corner Knee-Truss T2 (SF > 10\u00d7) + 6-DOF Blind Dovetail",
+      "note": "4 diagonal Corner Knee-Truss T2 struts with 2-stage Minkowski fillets (R=14 mm base / R=5.5 mm truss nodes), 6-DOF blind stopped dovetail, 0 screws, 0 supports.",
+      "items": [
+        {
+          "stl": "end_frame_lower",
+          "color": "steelBlue",
+          "pos": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rot": [
+            1.5707963267948966,
+            1.5707963267948966,
+            0.0
+          ],
+          "explode": [
+            -90.0,
+            0.0,
+            -35.0
+          ]
+        },
+        {
+          "stl": "end_frame_upper",
+          "color": "steelBlue",
+          "pos": [
+            0.0,
+            0.0,
+            180.0
+          ],
+          "rot": [
+            1.5707963267948966,
+            1.5707963267948966,
+            0.0
+          ],
+          "explode": [
+            -90.0,
+            0.0,
+            55.0
+          ]
+        },
+        {
+          "stl": "end_frame_lower",
+          "color": "steelBlue",
+          "pos": [
+            711.2,
+            248.9,
+            0.0
+          ],
+          "rot": [
+            1.5707963267948966,
+            -1.5707963267948966,
+            0.0
+          ],
+          "explode": [
+            90.0,
+            0.0,
+            -35.0
+          ]
+        },
+        {
+          "stl": "end_frame_upper",
+          "color": "steelBlue",
+          "pos": [
+            711.2,
+            248.9,
+            180.0
+          ],
+          "rot": [
+            1.5707963267948966,
+            -1.5707963267948966,
+            0.0
+          ],
+          "explode": [
+            90.0,
+            0.0,
+            55.0
+          ]
+        },
+        {
+          "stl": "twist_lock_nut",
+          "color": "sageTeal",
+          "pos": [
+            17.5,
+            38.0,
+            54.0
+          ],
+          "rot": [
+            1.5707963267948966,
+            1.5707963267948966,
+            0.0
+          ],
+          "explode": [
+            -32.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "stl": "twist_lock_nut",
+          "color": "sageTeal",
+          "pos": [
+            693.7,
+            38.0,
+            54.0
+          ],
+          "rot": [
+            1.5707963267948966,
+            -1.5707963267948966,
+            0.0
+          ],
+          "explode": [
+            32.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "stl": "steel_emt_rod_ref",
+          "color": "#94a3b8",
+          "pos": [
+            7.6,
+            38.0,
+            54.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "explode": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "stl": "twist_lock_nut",
+          "color": "sageTeal",
+          "pos": [
+            17.5,
+            210.9,
+            54.0
+          ],
+          "rot": [
+            1.5707963267948966,
+            1.5707963267948966,
+            0.0
+          ],
+          "explode": [
+            -32.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "stl": "twist_lock_nut",
+          "color": "sageTeal",
+          "pos": [
+            693.7,
+            210.9,
+            54.0
+          ],
+          "rot": [
+            1.5707963267948966,
+            -1.5707963267948966,
+            0.0
+          ],
+          "explode": [
+            32.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "stl": "steel_emt_rod_ref",
+          "color": "#94a3b8",
+          "pos": [
+            7.6,
+            210.9,
+            54.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "explode": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "stl": "twist_lock_nut",
+          "color": "sageTeal",
+          "pos": [
+            17.5,
+            38.0,
+            278.0
+          ],
+          "rot": [
+            1.5707963267948966,
+            1.5707963267948966,
+            0.0
+          ],
+          "explode": [
+            -32.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "stl": "twist_lock_nut",
+          "color": "sageTeal",
+          "pos": [
+            693.7,
+            38.0,
+            278.0
+          ],
+          "rot": [
+            1.5707963267948966,
+            -1.5707963267948966,
+            0.0
+          ],
+          "explode": [
+            32.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "stl": "steel_emt_rod_ref",
+          "color": "#94a3b8",
+          "pos": [
+            7.6,
+            38.0,
+            278.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "explode": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "stl": "twist_lock_nut",
+          "color": "sageTeal",
+          "pos": [
+            17.5,
+            210.9,
+            278.0
+          ],
+          "rot": [
+            1.5707963267948966,
+            1.5707963267948966,
+            0.0
+          ],
+          "explode": [
+            -32.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "stl": "twist_lock_nut",
+          "color": "sageTeal",
+          "pos": [
+            693.7,
+            210.9,
+            278.0
+          ],
+          "rot": [
+            1.5707963267948966,
+            -1.5707963267948966,
+            0.0
+          ],
+          "explode": [
+            32.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "stl": "steel_emt_rod_ref",
+          "color": "#94a3b8",
+          "pos": [
+            7.6,
+            210.9,
+            278.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "explode": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "plate1_packed",
+      "label": "A1 Plate 1: Lower + 4 Nuts (\u00d72)",
+      "tag": "3MF",
+      "explodable": false,
+      "defaultIso": [
+        0.65,
+        -1.15,
+        1.05
+      ],
+      "summary": "248.9 \u00d7 194.0 \u00d7 37.8 mm \u00b7 187.2 g PLA \u00b7 ~3.58 hrs/plate \u00b7 0.00 mm\u00b2 overhang",
+      "note": "Open lower Corner Knee-Truss T2 triangles + 4 nested twist-lock nuts at Y=142 mm (7.28 mm exact min gap to struts/fillets, 5.10 mm nut-to-nut).",
+      "items": [
+        {
+          "stl": "end_frame_lower",
+          "color": "steelBlue",
+          "pos": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "stl": "twist_lock_nut",
+          "color": "sageTeal",
+          "pos": [
+            55.0,
+            142.0,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "stl": "twist_lock_nut",
+          "color": "sageTeal",
+          "pos": [
+            101.0,
+            142.0,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "stl": "twist_lock_nut",
+          "color": "sageTeal",
+          "pos": [
+            147.0,
+            142.0,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "stl": "twist_lock_nut",
+          "color": "sageTeal",
+          "pos": [
+            193.0,
+            142.0,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "end_frame_upper",
+      "label": "A1 Plate 2: Upper Frame (\u00d72)",
+      "tag": "STL",
+      "explodable": false,
+      "defaultIso": [
+        0.65,
+        -1.15,
+        1.05
+      ],
+      "summary": "248.9 \u00d7 175.6 \u00d7 37.8 mm \u00b7 171.4 g PLA \u00b7 ~3.02 hrs/plate \u00b7 0.00 mm\u00b2 overhang",
+      "note": "Includes open upper Corner Knee-Truss T2 triangles + 6-DOF blind stopped dovetail mortises (2.88 mm solid inner stop wall + 41-deg vaulted roof).",
+      "items": [
+        {
+          "stl": "end_frame_upper",
+          "color": "steelBlue"
+        }
+      ]
+    },
+    {
+      "id": "twist_lock_nut",
+      "label": "Twist-Lock Collet Nut (\u00d78)",
+      "tag": "STL",
+      "explodable": false,
+      "defaultIso": [
+        1.0,
+        -1.0,
+        0.9
+      ],
+      "summary": "\u00d840.9 \u00d7 20.0 mm \u00b7 9.9 g PLA each \u00b7 M34\u00d73.0 41.7\u00b0 thread + 10.1\u00b0 squeeze cone",
+      "note": "Ergonomic 12-flute grip ring. Hand-twist 1/2 turn to compress all 4 collet fingers uniformly (360\u00b0) onto 3/4\" steel EMT (335 N / 75 lbf grip/rod).",
+      "items": [
+        {
+          "stl": "twist_lock_nut",
+          "color": "sageTeal"
+        }
+      ]
+    },
+    {
+      "id": "emt_collet_fit_test",
+      "label": "Test 1: EMT Collet + Nut",
+      "tag": "TEST",
+      "explodable": false,
+      "defaultIso": [
+        0.8,
+        -1.15,
+        0.95
+      ],
+      "summary": "89.0 \u00d7 41.0 \u00d7 31.0 mm \u00b7 29.7 g PLA \u00b7 ~49 min \u00b7 Verify EMT fit & thread spin",
+      "note": "Print this compact test coupon first to verify smooth hand-spin on the M34\u00d73.0 thread and rock-solid clamping on your exact 3/4\" steel EMT stick.",
+      "items": [
+        {
+          "stl": "emt_collet_fit_test",
+          "color": "warmOchre"
+        }
+      ]
+    },
+    {
+      "id": "dovetail_fit_test",
+      "label": "Test 2: 6-DOF Dovetail Pair",
+      "tag": "TEST",
+      "explodable": false,
+      "defaultIso": [
+        0.85,
+        -1.25,
+        0.75
+      ],
+      "summary": "54.0 \u00d7 42.0 \u00d7 16.8 mm \u00b7 15.3 g PLA \u00b7 ~22 min \u00b7 Verify 41\u00b0 gable roof & +0.70 mm droop relief",
+      "note": "Exact 22 \u00d7 16.8 mm post stub pair with +0.22 mm/side slip clearance and +0.70 mm vertical gable-roof headroom so 0.28 mm draft overhang droop never binds full seating.",
+      "items": [
+        {
+          "stl": "dovetail_fit_test",
+          "color": "warmOchre"
+        }
+      ]
+    }
+  ]
+}
