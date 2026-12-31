@@ -125,11 +125,13 @@ for out_html in (HTML_ART, HTML_LOCAL):
         "--out", out_html,
     ], check=True)
 
-# Capture Playwright verification screenshots (Assembled + Exploded + Plate 1 + Dovetail Fit-Test)
+# Capture Playwright verification screenshots (Assembled + Exploded + Plate 1 + Plate 2 + Test 1 Collet + Test 2 Dovetail)
 shots = [
     ("shoe_stand_3d_assembled.png", None, 0, False),
     ("shoe_stand_3d_exploded.png", None, 85, False),
     ("shoe_stand_3d_plate1.png", "A1 Plate 1", 0, True),
+    ("shoe_stand_3d_plate2.png", "A1 Plate 2", 0, True),
+    ("shoe_stand_3d_fittest.png", "Test 1: EMT Collet", 0, False),
     ("shoe_stand_3d_dovetail_test.png", "Test 2: 6-DOF Dovetail", 0, False),
 ]
 with sync_playwright() as p:

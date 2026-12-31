@@ -46,16 +46,30 @@ This repository contains the parametric CAD generator, watertight print plates, 
   </tr>
   <tr>
     <td width="50%" align="center">
-      <img src="docs/images/03_dovetail_fit_test.png" alt="6-DOF Dovetail Overhang Fit-Test Pair" />
+      <img src="docs/images/05_plate2_upper.png" alt="Bambu Lab A1 Plate 2 Upper Frame" />
       <br />
-      <b>6-DOF Dovetail Overhang Fit-Test</b><br />
-      <sub>22-minute test coupon matching the exact 41° vaulted roof and +0.70 mm overhang droop relief.</sub>
+      <b>Bambu Lab A1 Plate 2 (Upper Frame)</b><br />
+      <sub>Upper Corner Knee-Truss T2 frame with 6-DOF blind stopped dovetail mortises and +0.70 mm roof relief.</sub>
     </td>
     <td width="50%" align="center">
       <img src="docs/images/shoe_stand_simp_topo_fea.png" alt="2D SIMP Topology Optimization and Von Mises FEA" />
       <br />
       <b>SIMP Topology &amp; Von Mises FEA</b><br />
       <sub>2D Q4 plane-stress optimization eliminating sharp-corner stress spikes (38.6 MPa down to 4.4 MPa).</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="docs/images/04_collet_fit_test.png" alt="Test 1 EMT Collet and Twist-Lock Nut Fit-Test" />
+      <br />
+      <b>Test 1 — EMT Collet &amp; Nut Fit-Test</b><br />
+      <sub>49-minute coupon verifying smooth M34×3.0 thread spin and 360° grip on 3/4" steel EMT conduit.</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="docs/images/03_dovetail_fit_test.png" alt="Test 2 6-DOF Dovetail Overhang Fit-Test Pair" />
+      <br />
+      <b>Test 2 — 6-DOF Dovetail Fit-Test</b><br />
+      <sub>22-minute test pair matching the exact 41° vaulted gable roof and +0.70 mm overhang droop relief.</sub>
     </td>
   </tr>
 </table>
